@@ -8,16 +8,16 @@ Projects
 1. Hangman Game
 A terminal-based word guessing game.
 
-Features:**
+Features:
 - Random word selection
 - User guesses letters
 - Tracks incorrect attempts
 - Displays the game progress
 - Uses a separate word list
 
-Technologies:** Python
+Technologies:Python
 
-Run:**
+Run:
 ```bash
 cd Task1_hangman
 python hangman.py
@@ -26,16 +26,16 @@ python hangman.py
 2. Investment Portfolio Tracker
 A Python application for tracking stock investments.
 
-Features:**
+Features:
 - Accepts stock ticker symbols
 - Records purchase prices and quantities
 - Validates stock symbols
 - Calculates investment values and profit/loss
 - Uses CSV files for stock data
 
-Technologies:** Python, CSV
+Technologies:Python, CSV
 
-Run:**
+Run:
 ```bash
 cd task2_portfolio
 python portfolio_chaitanya.py
@@ -44,14 +44,14 @@ python portfolio_chaitanya.py
 3. Customer Support Chatbot
 A Python-based chatbot designed to respond to customer queries.
 
-Features:**
+Features:
 - Processes user questions
 - Uses FAQ data stored in JSON
 - Provides automated responses
 
-Technologies:** Python, JSON
+Technologies:Python, JSON
 
-Run:**
+Run:
 ```bash
 cd task4_chatbot
 python chatbot.py
