@@ -1,0 +1,36 @@
+
+{
+  "greetings": [
+    "hello",
+    "hi",
+    "hey",
+    "good morning",
+    "good afternoon"
+  ],
+  "faqs": [
+    {
+      "question": "What are your hours of operation?",
+      "answer": "We operate Monday through Friday from 9:00 AM to 6:00 PM IST."
+    },
+    {
+      "question": "How do I submit my internship project?",
+      "answer": "You can submit your public GitHub repository link through your Student Workspace."
+    },
+    {
+      "question": "When will I receive my certificate?",
+      "answer": "Certificates are reviewed and issued within 3-5 business days after your code review."
+    },
+    {
+      "question": "How can I reset my password?",
+      "answer": "Select Forgot Password on the login page."
+    },
+    {
+      "question": "How do I contact customer support?",
+      "answer": "Please contact the support team through your Student Workspace."
+    },
+    {
+      "question": "What should I include in my internship project?",
+      "answer": "Include your source code, a README file explaining your project, and any required documentation."
+    }
+  ]
+}
